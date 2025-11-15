@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 38 30% 96%;
+    --foreground: 32 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 32 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 32 20% 15%;
+
+    --primary: 120 25% 35%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 35 45% 70%;
+    --secondary-foreground: 32 20% 15%;
+
+    --muted: 38 20% 88%;
+    --muted-foreground: 32 15% 45%;
+
+    --accent: 28 60% 55%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 38 20% 85%;
+    --input: 38 20% 85%;
+    --ring: 120 25% 35%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 32 25% 12%;
+    --foreground: 38 20% 92%;
+
+    --card: 32 20% 15%;
+    --card-foreground: 38 20% 92%;
+
+    --popover: 32 20% 15%;
+    --popover-foreground: 38 20% 92%;
+
+    --primary: 120 30% 45%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 35 30% 35%;
+    --secondary-foreground: 38 20% 92%;
+
+    --muted: 32 15% 22%;
+    --muted-foreground: 38 15% 65%;
+
+    --accent: 28 55% 45%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 32 15% 25%;
+    --input: 32 15% 25%;
+    --ring: 120 30% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+/* 3D Flip Card Utilities */
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
